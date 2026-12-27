@@ -1,0 +1,20 @@
+{"text": "There is a pothole outside my house", "label": "pothole"}
+{"text": "A crater has opened in the middle of the junction", "label": "pothole"}
+{"text": "My scooter wheel sank into a hole on the tarmac", "label": "pothole"}
+{"text": "The road surface is cracked for a long stretch", "label": "road_damage"}
+{"text": "Footpath broken and tiles are loose", "label": "road_damage"}
+{"text": "The asphalt has peeled off after the rains", "label": "road_damage"}
+{"text": "Garbage has not been collected for a week", "label": "garbage"}
+{"text": "Trash is piled beside the park gate", "label": "garbage"}
+{"text": "Stray dogs are tearing open bags of kitchen scraps on the corner", "label": "garbage"}
+{"text": "Water leakage from the main line", "label": "water_leakage"}
+{"text": "A burst pipe is flooding the lane", "label": "water_leakage"}
+{"text": "Drinking water is spraying out of the ground", "label": "water_leakage"}
+{"text": "The drain is clogged and smells", "label": "drainage"}
+{"text": "Sewage is coming out of the manhole", "label": "drainage"}
+{"text": "Rainwater stays on our street for days", "label": "drainage"}
+{"text": "Street light has been off since Monday", "label": "streetlight"}
+{"text": "Lamp post bulb is flickering", "label": "streetlight"}
+{"text": "It is pitch dark at night on our road", "label": "streetlight"}
+{"text": "A tree branch is blocking the bus shelter", "label": "other"}
+{"text": "The park bench is broken", "label": "other"}

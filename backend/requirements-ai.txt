@@ -1,0 +1,3 @@
+# Optional local models (large download). Not installed or tested during development.
+transformers>=4.45,<5
+torch>=2.4
